@@ -1,0 +1,47 @@
+id ,region,branch_office,warehouse_name,nearest_station,contact
+SAIL_WH_01,Northern,Delhi,"Okhla Industrial Area (B4-B8), New Delhi",Okhla/Delhi,whmdel.cmo@sail.in
+SAIL_WH_02,Northern,Faridabad,"Sector-5, Near Goodyear Ltd, Ballabhgarh, Haryana",Ballabhgarh,bmfar.cmo@sail.in
+SAIL_WH_03,Northern,Kanpur,"Panki Warehouse, Near Bhauti Chungi, Kanpur",Panki,bmkan.cmo@sail.in
+SAIL_WH_04,Northern,Prayagraj,"Naini, Near TSL, Mirzapur Road, Allahabad",Naini,bmpra.cmo@sail.in
+SAIL_WH_05,Northern,Chandigarh,"Railway Station Road, Vill Darua, Chandigarh (CA)",Chandigarh,bmcha.cmo@sail.in
+SAIL_WH_06,Northern,Mandi Gobindgarh,G.T. Road Mandi Gobindgarh (CA),Mandi Gobindgarh,bmman.cmo@sail.in
+SAIL_WH_07,Northern,Jammu,"Behind Jammu Tawi Railway Station, Jammu (WH/CA)",Jammu Tawi,bmjam.cmo@sail.in
+SAIL_WH_08,Northern,Srinagar,"SICOP, Opp. SAFCO Mills, Pampore, Srinagar",Srinagar,bmjam.cmo@sail.in
+SAIL_WH_09,Western,Gwalior,"Resham Mill Road, Birla Nagar, Gwalior (WH)",Gwalior,bmgwa.cmo@sail.in
+SAIL_WH_10,Western,Baroda (Vadodara),Vadodara - Warehouse (WH),Vadodara,bmbar.cmo@sail.in
+SAIL_WH_11,Western,Nagpur,"CA - 31 Kms Stone, NH-7, Dongargaon, Nagpur (CA)",Nagpur,bmnag.cmo@sail.in
+SAIL_WH_12,Western,Kota,"Road No.1 IPIA Near Dakania Talav Rly Stn, Kota (WH)",Kota,bmkot.cmo@sail.in
+SAIL_WH_13,Western,Jaipur,"CA - Khasra No.9/2, Agarwal Farm, Kota/Jaipur area (CA)",Jaipur,bmjai.cmo@sail.in
+SAIL_WH_14,Eastern,Kolkata,"Chikhrand, Janai Road, Dankuni, Dist: Hooghly, West Bengal (WH)",Dankuni,bmkol.cmo@sail.in
+SAIL_WH_15,Eastern,Durgapur,"Surya Sen Sarani, Durgapur (WH)",Durgapur,bmdur.cmo@sail.in
+SAIL_WH_16,Eastern,Bokaro,"Marafari, Dist: Jharkhand (WH)",Bokaro region,whmbok.cmo@sail.in
+SAIL_WH_17,Eastern,Bhubaneswar,"CA - Govindpur Chowk, Tangi, Odisha (CA)",Bhubaneswar,bmbhu.cmo@sail.in
+SAIL_WH_18,Eastern,Rourkela,SAIL Regional Warehouse - Rourkela (WH),Rourkela,regional.cmo@sail.in
+SAIL_WH_19,Eastern,Jamshedpur,SAIL/CMO Warehouse - Jamshedpur area (WH/CA),Tatanagar,regional.cmo@sail.in
+SAIL_WH_20,Southern,Chennai,"MMDA Iron & Steel Market, Sathankadu, Manali, Chennai (WH)","Manali, Chennai",bmche.cmo@sail.in
+SAIL_WH_21,Southern,Bangalore,Bangalore Warehouse (WH) - JC Road area,Bangalore City,bmbang.cmo@sail.in
+SAIL_WH_22,Southern,Hyderabad,"Nagulapalli Village, Dist.Medak, Telangana (WH)",Hyderabad region,bmhyd.cmo@sail.in
+SAIL_WH_23,Southern,Visakhapatnam,Visakhapatnam Warehouse (WH),Visakhapatnam,bmvsk.cmo@sail.in
+SAIL_WH_24,Southern,Coimbatore,Coimbatore / Tiruppur area Warehouse (WH),Coimbatore,bmtri.cmo@sail.in
+SAIL_WH_25,Western,Mumbai,Mumbai Warehouse (WH) - western region,Mumbai,bmmum.cmo@sail.in
+SAIL_WH_26,Western,Ahmedabad,Ahmedabad Warehouse (WH),Ahmedabad,bmabd.cmo@sail.in
+SAIL_WH_27,Western,Surat,Surat Warehouse (WH),Surat,bmsrt.cmo@sail.in
+SAIL_WH_28,Central,Bhopal,Bhopal Warehouse (WH),Bhopal,bmbpl.cmo@sail.in
+SAIL_WH_29,Central,Indore,Indore Warehouse (WH),Indore,bmind.cmo@sail.in
+SAIL_WH_30,Central,Jabalpur,Jabalpur Warehouse (WH),Jabalpur,bmjbp.cmo@sail.in
+SAIL_WH_31,Northern,Lucknow,Lucknow Warehouse (WH),Lucknow,bmluck.cmo@sail.in
+SAIL_WH_32,Northern,Agra,"Hathras Road, Naraich, Agra (WH/CA)",Agra,bmagr.cmo@sail.in
+SAIL_WH_33,Eastern,Patna,Patna Warehouse (WH),Patna,bmpat.cmo@sail.in
+SAIL_WH_34,Eastern,Ranchi,Ranchi Warehouse (WH),Ranchi,bmrnc.cmo@sail.in
+SAIL_WH_35,Eastern,Jasidih (Deoghar CA),"Consignment Agency - Jasidih Main Road, Industrial Area",Jasidih Jn,whmbok.cmo@sail.in
+SAIL_WH_36,Eastern,Cuttack,Cuttack Warehouse (WH),Cuttack,bmcutt.cmo@sail.in
+SAIL_WH_37,Southern,Tiruchirapalli,"CWC Complex, KK Nagar, Tiruchirapalli (WH)",Tiruchirapalli,bmtri.cmo@sail.in
+SAIL_WH_38,Southern,Kochi,Kochi Warehouse (WH) - GCDA area,Kochi,bmkoch.cmo@sail.in
+SAIL_WH_39,Southern,Vijayawada,Vijayawada Warehouse (WH),Vijayawada,bmvij.cmo@sail.in
+SAIL_WH_40,Western,Pune,Pune Warehouse (WH),Pune,bmpune.cmo@sail.in
+SAIL_WH_41,Western,Ahmednagar,Ahmednagar Warehouse (WH) - example regional,Ahmednagar,bmagn.cmo@sail.in
+SAIL_WH_42,Northern,Mandi,Mandi Warehouse (WH) - regional,Mandi,bmman.cmo@sail.in
+SAIL_WH_43,Eastern,Howrah,Howrah / Haldia Warehouse (WH),Howrah/Haldia,bmhow.cmo@sail.in
+SAIL_WH_44,Eastern,Haldia,Haldia Warehouse (WH) - port area,Haldia,bmhald.cmo@sail.in
+SAIL_WH_45,Central,Sagar,Sagar Warehouse (WH),Sagar,bmsgr.cmo@sail.in
+SAIL_WH_46,Northern,Jodhpur/Jaipur area,Jodhpur/Jaipur region Warehouse (WH/CA),Jodhpur/Jaipur,bmjai.cmo@sail.in
